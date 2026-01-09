@@ -1,6 +1,6 @@
 services:
   sqlserverdev:
-    image: mcr.microsoft.com/mssql/server:2025-latest
+    image: mcr.microsoft.com/mssql/server:2022-latest
     container_name: sqlserverdev
     ports:
       - "1433:1433"
